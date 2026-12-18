@@ -5,7 +5,7 @@ function Navbar() {
     <nav className=" bg-gradient-to-r from-pink-400 via-purple-400 to-blue-400  h-24 flex items-center justify-between px-8 fixed top-0 left-0 z-50 w-full ">
      <div className="">
       
-      <img className="w-24 h-auto" src="/logo.avif" alt="/Appli logo" />
+      <img className="w-24 h-auto" src={`${import.meta.env.BASE_URL}logo.avif`} alt="/Appli logo" />
    
      </div>     
      <button

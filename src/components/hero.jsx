@@ -8,7 +8,7 @@ function Hero(){
              <button className="bg-white text-purple-600 px-8 py-3 rounded-full mt-6 font-bold hover:bg-purple-100 ">Download Now</button>
             </div>
             <div className="w-full md:w-1/2 flex justify-center">
-                <img className="w-64 md:w-80 h-auto object-contain" src="/mobile.png" alt="mobile"/></div>
+                <img className="w-64 md:w-80 h-auto object-contain" src={`${import.meta.env.BASE_URL}mobile.png`} alt="mobile"/></div>
             </div>
         </section>
         )
